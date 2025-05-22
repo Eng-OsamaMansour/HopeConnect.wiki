@@ -1,6 +1,7 @@
 # HopeConnect - Wiki Home
 
 HopeConnect is a Django-based backend platform designed to manage humanitarian aid, donations, orphan sponsorships, and volunteer services for children affected by the war in Gaza.
+ **Primary Goal**: Connect donors, sponsors, and volunteers with orphanages and children in need.
 
 ## Key Objectives
 
