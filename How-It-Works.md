@@ -4,7 +4,7 @@ This page explains how the HopeConnect system works behind the scenes — from u
 
 ---
 
-##  1. User Roles & Access
+## 1. User Roles & Access
 
 There are multiple types of users in the system:
 - **Donor**: Can view campaigns, donate to orphans/orphanages.
