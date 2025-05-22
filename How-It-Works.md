@@ -16,7 +16,7 @@ Each user logs in via the `accounts/` app and receives role-based permissions.
 
 ---
 
-## 🏠 2. Orphanage & Orphan Management
+##  2. Orphanage & Orphan Management
 
 Admins and managers can:
 - Create and update orphanages via the `orphanages/` app.
