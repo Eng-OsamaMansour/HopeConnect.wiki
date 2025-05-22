@@ -31,24 +31,24 @@ Handles volunteer registration, availability, and assignment to campaigns or orp
 ##  NLP Module
 
 ### `matcher/`
-This app integrates with a Flask-based AI service using RoBERTa-Large to:
+This app integrates with a Flask-based NLP service using RoBERTa to:
 - Classify uploaded reports or data into predefined concerns
 - Trigger alerts based on matching text or concerns
-- Prevent redundant concern names (e.g. “Fire” vs. “Wildfire”)
+- Prevent duplicate concern names (e.g., “Fire” vs. “Wildfire”)
 
 ---
 
 ##  Supporting Apps
 
 ### `logistics/`, `impact/`, `payment/`, `services/`
-These modules support aid delivery, impact tracking, payment processing, and other backend services.
+These modules support aid delivery, impact tracking, payment processing, and other backend operations.
 
 ---
 
 ##  API Routing
 
 ### `api/`
-Provides a centralized place for defining and organizing API endpoints for all other apps.
+Centralized routing system that connects all API endpoints of the project in one place.
 
 ---
 
