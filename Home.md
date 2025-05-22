@@ -1,18 +1,16 @@
-
-
 # HopeConnect - Wiki Home
 
 **HopeConnect** is a Django-based backend platform designed to manage humanitarian aid, donations, orphan sponsorships, and volunteer services for children affected by the war in Gaza.
 
- **Primary Goal**: Connect donors, sponsors, and volunteers with orphanages and children in need.
+**Primary Goal**: Connect donors, sponsors, and volunteers with orphanages and children in need.
 
 ##  Key Objectives
 
 - Provide a structured API for managing orphanages, orphans, and volunteers.
 - Track and manage donations, both financial and material.
 - Handle emergency and sponsorship campaigns.
-- Use machine learning (NLP) to classify reports and alerts.
-- Notify users using smart alerts powered by Google Cloud Pub/Sub.
+- Use natural language processing (NLP) to classify reports and match alerts.
+- Notify users through a structured alerting system based on data content and concern relevance.
 
 ##  Main Functional Modules
 
@@ -23,12 +21,15 @@
 - **matcher** – NLP module for classifying reports and matching alerts.
 - **logistics, impact, payments** – Supporting modules for handling operations.
 
-##  Hosted On
+##  Project Tools
 
-- **Google Cloud Functions** – Main API execution
-- **Google Cloud Run** – Dockerized NLP service
-- **Cloud SQL** – Database
-- **Pub/Sub** – Event-based alert notifications
+- **Django & Django REST Framework**
+- **MySQL** as the database
+- **Flask + Transformers (RoBERTa)** for the NLP Matcher
+- **Docker Compose** (configuration provided)
+- **Seed CSV File** for initial data population
 
 ---
+
+
 
