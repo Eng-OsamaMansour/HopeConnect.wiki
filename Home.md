@@ -64,9 +64,12 @@ HopeConnect is a purpose-built backend API and platform that brings together don
 
 ## 📎 Quick Links
 
-- **[Getting Started](#)** → Instructions for cloning, configuring, and running HopeConnect locally  
-- **[Architecture & Design](#)** → High-level diagrams, data models, and tech stack details  
-- **[Authentication & Authorization](#)** → How JWT tokens, roles, and permissions work  
-- **[API Reference](#)** → Complete list of endpoints, request/response schemas, and examples  
-- **[Testing & QA](#)** → PyTest commands, Postman collection, and manual verification steps  
-- **[Contributing](#)** → Fork-and-pull-request workflow, coding standards, and style guidelines
+## 📚 Table of Contents
+
+- **[Getting Started](#getting-started)** → Instructions for cloning, configuring, and running HopeConnect locally  
+- **[Architecture & Design](#architecture--design)** → High-level diagrams, data models, and tech stack details  
+- **[Authentication & Authorization](#authentication--authorization)** → How JWT tokens, roles, and permissions work  
+- **[API Reference](#api-reference)** → Complete list of endpoints, request/response schemas, and examples  
+- **[Testing & QA](#testing--qa)** → PyTest commands, Postman collection, and manual verification steps  
+
+
