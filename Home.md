@@ -47,8 +47,8 @@ HopeConnect is a purpose-built backend API and platform that brings together don
 
 ### 🙋 Volunteer Matching
 - Volunteers declare skills, availability, and location  
-- Simple rule-based matcher recommends orphanages or campaigns  
-- Volunteers can accept or decline assignments
+- AI Based matcher using embiding models
+- Auto match between volunteers and orphanages
 
 ### 🚚 Delivery Coordination
 - Schedule pickups and drop-offs with GPS coordinates  
