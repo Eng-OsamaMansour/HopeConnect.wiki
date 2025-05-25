@@ -1,18 +1,21 @@
 # Getting Started
 
-## Prerequisites
+This guide will help you set up and run **HopeConnect** on your local machine.
 
-- Docker & Docker Compose  
-- Git  
-- An environment file named `.env` containing:
+---
 
-  ```ini
-  SECRET_KEY=your_django_secret_key
-  DB_USER=hopeuser
-  DB_PASSWORD=hopepass
-  DB_HOST=mysql
-  DB_PORT=3306
-  DB_NAME=hopeconnect
-  STRIPE_SECRET_KEY=sk_test_<your_key>
-  STRIPE_WEBHOOK_SECRET=whsec_<your_secret>
+## 1. Clone the repository
 
+```bash
+git clone https://github.com/<your-org>/HopeConnect.git
+cd HopeConnect
+# Create virtual environment
+python3 -m venv .venv
+
+# Activate it
+
+# On Linux / macOS
+source .venv/bin/activate
+
+# On Windows
+.venv\Scripts\activate
